@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mesh Topology Animation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MESH TOPOLOGY</h1>
+        <p>Multiple Connections, One Network</p>
+    </header>
+
+    <section class="introduction">
+        <h2>What is Mesh Topology?</h2>
+        <p>
+            Mesh Topology is a type of network where computers
+            are connected to multiple other computers.
+            In a full mesh topology, every computer has a direct
+            connection to every other computer.
+        </p>
+    </section>
+
+    <section class="network">
+
+        <h2>Network Animation</h2>
+        <p class="subtitle">
+            Watch how multiple devices communicate with each other.
+        </p>
+
+        <div class="network-area">
+
+            <!-- CONNECTION LINES -->
+            <svg class="connections" viewBox="0 0 700 500">
+
+                <line x1="350" y1="75" x2="570" y2="175"/>
+                <line x1="350" y1="75" x2="570" y2="355"/>
+                <line x1="350" y1="75" x2="350" y2="430"/>
+                <line x1="350" y1="75" x2="130" y2="355"/>
+                <line x1="350" y1="75" x2="130" y2="175"/>
+
+                <line x1="570" y1="175" x2="570" y2="355"/>
+                <line x1="570" y1="175" x2="350" y2="430"/>
+                <line x1="570" y1="175" x2="130" y2="355"/>
+                <line x1="570" y1="175" x2="130" y2="175"/>
+
+                <line x1="570" y1="355" x2="350" y2="430"/>
+                <line x1="570" y1="355" x2="130" y2="355"/>
+                <line x1="570" y1="355" x2="130" y2="175"/>
+
+                <line x1="350" y1="430" x2="130" y2="355"/>
+                <line x1="350" y1="430" x2="130" y2="175"/>
+
+                <line x1="130" y1="355" x2="130" y2="175"/>
+
+            </svg>
+
+            <!-- DATA PACKETS -->
+            <div class="data data1"></div>
+            <div class="data data2"></div>
+            <div class="data data3"></div>
+            <div class="data data4"></div>
+            <div class="data data5"></div>
+
+            <!-- COMPUTERS -->
+            <div class="computer pc1">
+                <div class="monitor">💻</div>
+                <span>Computer 1</span>
+            </div>
+
+            <div class="computer pc2">
+                <div class="monitor">💻</div>
+                <span>Computer 2</span>
+            </div>
+
+            <div class="computer pc3">
+                <div class="monitor">💻</div>
+                <span>Computer 3</span>
+            </div>
+
+            <div class="computer pc4">
+                <div class="monitor">💻</div>
+                <span>Computer 4</span>
+            </div>
+
+            <div class="computer pc5">
+                <div class="monitor">💻</div>
+                <span>Computer 5</span>
+            </div>
+
+        </div>
+
+        <p class="animation-note">
+            ✦ Moving pink and blue lights represent data traveling
+            through different network connections.
+        </p>
+
+    </section>
+
+    <section class="information">
+
+        <div class="info-card">
+            <h2>Advantages</h2>
+            <ul>
+                <li>Highly reliable network.</li>
+                <li>Multiple paths for data transmission.</li>
+                <li>Failure of one connection does not necessarily stop the network.</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h2>Disadvantages</h2>
+            <ul>
+                <li>Expensive to install.</li>
+                <li>Requires many cables and connections.</li>
+                <li>Complex to manage and maintain.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <footer>
+        <h2>Thank You!</h2>
+        <p>Mesh Topology - Computer Networking</p>
+    </footer>
+
+</body>
+</html>
